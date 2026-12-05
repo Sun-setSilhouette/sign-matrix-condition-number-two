@@ -30,9 +30,10 @@ The proof was developed independently of the subsequent result by Matias Andia r
 
 ## Computational materials
 
-The finite-order verification covers 94,005 exceptional odd orders, including 93,441 bordered additive-block constructions and 564 residual sign matrices.
+The complete computational dataset, spectral certificates, and verification programs are publicly available.
 
-The accompanying computational dataset, spectral certificates, and verification programs are being prepared for public release. These materials are not yet publicly available, and the computational part of the proof cannot currently be independently reproduced from this repository alone.
+- [Computational certificates — Release v1.0](https://github.com/Sun-setSilhouette/sign-matrix-condition-number-two/releases/tag/v1.0)
+- [Verification programs and reproducibility instructions](verification/)
 
 ## AI assistance
 
