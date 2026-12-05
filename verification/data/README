@@ -1,0 +1,7 @@
+# Computational Data
+
+The `scalar/` directory contains the programs and data used to verify the scalar criterion and determine the exceptional odd orders.
+
+The matrix certificates for all 94,005 exceptional orders are distributed separately as ZIP archives through GitHub Releases.
+
+Extracting these archives into the `verification/` directory restores the complete `data/bordered/` and `data/residual/` directories.
