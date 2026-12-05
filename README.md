@@ -2,7 +2,7 @@
 
 **Author:** Yuhui Zhang (Tsinghua University)
 
-## Main result
+## Main results
 
 This manuscript presents an independent proof of the sharp uniform bound
 
@@ -18,13 +18,13 @@ Moreover,
 \kappa(n)<2\qquad(n\neq3),
 ```
 
-with equality attained at order $3$.
+with equality attained only at order $3$.
 
-The proof combines analytic estimates, explicit Hadamard order thresholds, and rigorous computational verification of the remaining finite range.
+The proof combines probabilistic estimates, explicit Hadamard order thresholds, structured matrix constructions, and rigorous computational verification of the remaining finite range.
 
 ## Manuscript status
 
-An earlier version of this manuscript was submitted to arXiv on November 9, 2026, and has not yet been publicly announced. This repository contains the revised manuscript, which remains subject to further revision.
+This repository contains the original manuscript submitted to arXiv on November 9, 2026, which has not yet been publicly announced there.
 
 The proof was developed independently of the subsequent result by Matias Andia recorded in OpenProblemsInNLA on November 23, 2026.
 
@@ -32,14 +32,18 @@ The proof was developed independently of the subsequent result by Matias Andia r
 
 The finite-order verification covers 94,005 exceptional odd orders, including 93,441 bordered additive-block constructions and 564 residual sign matrices.
 
-The accompanying computational dataset, spectral certificates, and verification programs are being prepared for public release. The full dataset is not yet publicly available.
+The accompanying computational dataset, spectral certificates, and verification programs are being prepared for public release. These materials are not yet publicly available, and the computational part of the proof cannot currently be independently reproduced from this repository alone.
 
 ## AI assistance
 
-The role of AI assistance in the research, computational verification, and manuscript preparation is described in the manuscript.
+AI assistance was used in the development of mathematical arguments, computational searches, verification procedures, and manuscript preparation.
+
+The author takes responsibility for the mathematical claims and the accompanying computational results.
 
 ## Related open problem
 
 [IS-04 — A condition number of two for a sign matrix in every dimension](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/main/eigenvalues-and-inverse-problems/IS-04)
 
-Comments and suggestions are welcome.
+## Feedback
+
+Comments, corrections, and suggestions are welcome.
